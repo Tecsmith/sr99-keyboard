@@ -27,7 +27,9 @@ A minimalist 1800 keyboard
 ## PCB
 
 <table>
+  <tr><th colspan="12">Ideation</th></tr>
   <tr><td colspan="12" align="center"><img src="docs/img/sr99kb-pshop-render.png"></td></tr>
+  <tr><th colspan="4">Display</th><th colspan="4">Matrix</th><th colspan="4">Plate</th></tr>
   <tr>
     <td colspan="4" align="center"><img src="docs/img/sr99kb-kle-display.png" width="320"></td>
     <td colspan="4" align="center"><img src="docs/img/sr99kb-kle-matrix.png" width="320"></td>
